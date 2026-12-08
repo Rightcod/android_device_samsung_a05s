@@ -351,6 +351,7 @@ vendor.qc2audio.suspend.enabled=true
 
 # Bengal Display & Gralloc DMA-BUF Heap Properties
 ro.adb.secure=0
+ro.logd.kernel=false
 ro.logd.auditd=false
 vendor.gralloc.use_dma_buf_heaps=1
 vendor.display.disable_layer_stitch=1

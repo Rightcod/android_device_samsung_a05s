@@ -29,7 +29,7 @@
 #
 
 on boot
-    write /proc/sys/vm/swappiness 130
+    write /proc/sys/vm/swappiness 60
     write /sys/devices/system/cpu/cpufreq/boost 1
 
 # Pageboostd
